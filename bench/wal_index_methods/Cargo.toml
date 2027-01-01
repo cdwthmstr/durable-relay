@@ -9,7 +9,7 @@ edition = "2024"
 publish = false
 
 [dependencies]
-rusqlite = "0.40.1"
+rusqlite = "0.44.0"
 memmap2 = "0.9"
 
 [workspace]
